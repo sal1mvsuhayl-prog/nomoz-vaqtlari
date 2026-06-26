@@ -373,7 +373,6 @@ export default function App() {
                   <Sunrise className={`w-8 h-8 ${nextPrayer.key === "bomdod" ? "text-secondary" : "text-primary"}`} />
                   <span className={`font-label-md ${nextPrayer.key === "bomdod" ? "text-secondary font-bold" : "text-on-surface-variant"}`}>Bomdod</span>
                   <span className={`font-headline-md ${nextPrayer.key === "bomdod" ? "text-secondary font-bold" : "text-on-surface"}`}>{prayerData.times.bomdod}</span>
-                  <span className="px-2.5 py-0.5 rounded-sm bg-surface-variant text-[10px] font-bold text-on-surface-variant uppercase tracking-wider">Saharlik</span>
                 </div>
 
                 {/* Quyosh */}
@@ -386,7 +385,6 @@ export default function App() {
                   <SunDim className={`w-8 h-8 ${nextPrayer.key === "quyosh" ? "text-secondary" : "text-primary"}`} />
                   <span className={`font-label-md ${nextPrayer.key === "quyosh" ? "text-secondary font-bold" : "text-on-surface-variant"}`}>Quyosh</span>
                   <span className={`font-headline-md ${nextPrayer.key === "quyosh" ? "text-secondary font-bold" : "text-on-surface"}`}>{prayerData.times.quyosh}</span>
-                  <span className="px-2.5 py-0.5 rounded-sm bg-error-container text-[10px] font-bold text-on-error-container uppercase tracking-wider">Makruh</span>
                 </div>
 
                 {/* Peshin */}
@@ -399,7 +397,6 @@ export default function App() {
                   <Sun className={`w-8 h-8 ${nextPrayer.key === "peshin" ? "text-secondary" : "text-primary"}`} />
                   <span className={`font-label-md ${nextPrayer.key === "peshin" ? "text-secondary font-bold" : "text-on-surface-variant"}`}>Peshin</span>
                   <span className={`font-headline-md ${nextPrayer.key === "peshin" ? "text-secondary font-bold" : "text-on-surface"}`}>{prayerData.times.peshin}</span>
-                  <span className="px-2.5 py-0.5 rounded-sm bg-secondary-container text-[10px] font-bold text-on-secondary-container uppercase tracking-wider">Sunnat</span>
                 </div>
 
                 {/* Asr */}
@@ -412,9 +409,6 @@ export default function App() {
                   <CloudSun className={`w-8 h-8 ${nextPrayer.key === "asr" ? "text-secondary" : "text-primary"}`} />
                   <span className={`font-label-md ${nextPrayer.key === "asr" ? "text-secondary font-bold" : "text-on-surface-variant"}`}>Asr</span>
                   <span className={`font-headline-md ${nextPrayer.key === "asr" ? "text-secondary font-bold" : "text-on-surface"}`}>{prayerData.times.asr}</span>
-                  <span className={`px-2.5 py-0.5 rounded-sm text-[10px] font-bold uppercase tracking-wider ${
-                    nextPrayer.key === "asr" ? "bg-white text-secondary" : "bg-surface-variant text-on-surface-variant"
-                  }`}>Hozir</span>
                 </div>
 
                 {/* Shom */}
@@ -427,7 +421,6 @@ export default function App() {
                   <Sunset className={`w-8 h-8 ${nextPrayer.key === "shom" ? "text-secondary" : "text-primary"}`} />
                   <span className={`font-label-md ${nextPrayer.key === "shom" ? "text-secondary font-bold" : "text-on-surface-variant"}`}>Shom</span>
                   <span className={`font-headline-md ${nextPrayer.key === "shom" ? "text-secondary font-bold" : "text-on-surface"}`}>{prayerData.times.shom}</span>
-                  <span className="px-2.5 py-0.5 rounded-sm bg-surface-variant text-[10px] font-bold text-on-surface-variant uppercase tracking-wider">Iftorlik</span>
                 </div>
 
                 {/* Xufton */}
@@ -440,7 +433,6 @@ export default function App() {
                   <Moon className={`w-8 h-8 ${nextPrayer.key === "xufton" ? "text-secondary" : "text-primary"}`} />
                   <span className={`font-label-md ${nextPrayer.key === "xufton" ? "text-secondary font-bold" : "text-on-surface-variant"}`}>Xufton</span>
                   <span className={`font-headline-md ${nextPrayer.key === "xufton" ? "text-secondary font-bold" : "text-on-surface"}`}>{prayerData.times.xufton}</span>
-                  <span className="px-2.5 py-0.5 rounded-sm bg-surface-variant text-[10px] font-bold text-on-surface-variant uppercase tracking-wider">Farz</span>
                 </div>
 
               </div>
