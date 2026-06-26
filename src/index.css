@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-variant: #e1e3e4;
+  --color-secondary-fixed-dim: #88d982;
+  --color-secondary: #1b6d24;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-tertiary: #ffffff;
+  --color-secondary-container: #a0f399;
+  --color-on-primary-container: #647167;
+  --color-on-primary: #ffffff;
+  --color-on-tertiary-fixed-variant: #4f4440;
+  --color-on-surface-variant: #434844;
+  --color-surface-tint: #556158;
+  --color-on-secondary-fixed: #002204;
+  --color-inverse-surface: #2e3132;
+  --color-on-secondary-fixed-variant: #005312;
+  --color-surface-dim: #d9dadb;
+  --color-primary-fixed-dim: #bdcabe;
+  --color-tertiary-fixed: #f0dfd9;
+  --color-on-secondary: #ffffff;
+  --color-inverse-on-surface: #f0f1f2;
+  --color-tertiary: #685c57;
+  --color-surface-container-highest: #e1e3e4;
+  --color-surface: #f8f9fa;
+  --color-on-primary-fixed: #131e17;
+  --color-inverse-primary: #bdcabe;
+  --color-on-surface: #191c1d;
+  --color-surface-container-low: #f3f4f5;
+  --color-primary-fixed: #d9e6da;
+  --color-on-error: #ffffff;
+  --color-surface-bright: #f8f9fa;
+  --color-primary: #556158;
+  --color-error: #ba1a1a;
+  --color-surface-container-high: #e7e8e9;
+  --color-background: #f8f9fa;
+  --color-primary-container: #e8f5e9;
+  --color-on-secondary-container: #217128;
+  --color-on-error-container: #93000a;
+  --color-on-tertiary-fixed: #221a16;
+  --color-on-tertiary-container: #776b66;
+  --color-error-container: #ffdad6;
+  --color-outline: #747873;
+  --color-outline-variant: #c3c8c2;
+  --color-tertiary-fixed-dim: #d3c3be;
+  --color-tertiary-container: #ffeee8;
+  --color-on-background: #191c1d;
+  --color-on-primary-fixed-variant: #3e4a41;
+  --color-secondary-fixed: #a3f69c;
+  --color-surface-container: #edeeef;
+
+  /* Spacing */
+  --spacing-gutter: 24px;
+  --spacing-xs: 4px;
+  --spacing-lg: 48px;
+  --spacing-xl: 80px;
+  --spacing-md: 24px;
+  --spacing-sm: 12px;
+  --spacing-base: 8px;
+  --spacing-container-max: 1120px;
+
+  /* Font Families */
+  --font-headline-md: "Inter", sans-serif;
+  --font-headline-lg: "Inter", sans-serif;
+  --font-label-sm: "Inter", sans-serif;
+  --font-label-md: "Inter", sans-serif;
+  --font-display: "Inter", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+
+  /* Font Sizes */
+  --font-size-headline-md: 24px;
+  --font-size-headline-lg: 32px;
+  --font-size-label-sm: 12px;
+  --font-size-label-md: 14px;
+  --font-size-display: 48px;
+  --font-size-body-md: 16px;
+  --font-size-body-lg: 18px;
+}
+
+/* Custom Styles from Stitch Design Export */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fa;
+  color: #191c1d;
+}
+
+.active-prayer-card {
+  background-color: #e8f5e9;
+  box-shadow: 0px 10px 30px rgba(46, 125, 50, 0.05);
+  border: 1px solid #c3c8c2;
+}
+
+.prayer-card {
+  transition: all 0.3s ease;
+  border: 1px solid #e8f5e9;
+}
+
+.prayer-card:hover {
+  border-color: #1b6d24;
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

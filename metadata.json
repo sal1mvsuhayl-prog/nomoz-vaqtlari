@@ -1,0 +1,6 @@
+{
+  "name": "Tashkent Prayer Times",
+  "description": "Spiritual Clarity — Live prayer times, monthly calendars, steps of namoz, and interactive Qibla compass for cities in Uzbekistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
